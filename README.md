@@ -1,4 +1,4 @@
-# Todoist (todoist)
+# Todoist
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,115 +66,197 @@
 
 Todoist is a productivity platform providing task management APIs for developers. The Todoist API v1 unifies the Sync and REST APIs into a single interface, offering programmatic access to tasks, projects, sections, labels, reminders, comments, workspaces, and webhooks. SDKs are available in Python and TypeScript.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/todoist/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/todoist/refs/heads/main/apis.yml)
+**Areas:** Productivity · Task · To-Do · Task Management · Collaboration
 
-## Scope
+## Todoist on APIs.io
 
-- **Type:** Index
-- **Position:** Consumer
-- **Access:** 3rd-Party
+Everything profiled for Todoist is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/todoist/](https://apis.io/providers/todoist/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (11)
 
-- Productivity
-- Tasks
-- To-Do
-- Task Management
-- Collaboration
+- [Todoist REST API v2](https://apis.io/apis/todoist/todoist-rest-api/) — The Todoist REST API v2 is the legacy recommended API for external integrations, providing access to tasks, projects, sections, labels, comments, and…
+- [Todoist Sync API v9](https://apis.io/apis/todoist/todoist-sync-api-v9/) — The Todoist Sync API is designed for clients maintaining a local representation of user data, allowing incremental synchronization of projects, tasks,…
+- [Todoist Comments API](https://apis.io/apis/todoist/todoist-comments-api/) — Comment and note operations
+- [Todoist Labels API](https://apis.io/apis/todoist/todoist-labels-api/) — Label management operations
+- [Todoist Projects API](https://apis.io/apis/todoist/todoist-projects-api/) — Project management operations
+- [Todoist Reminders API](https://apis.io/apis/todoist/todoist-reminders-api/) — Reminder management operations
+- [Todoist Sections API](https://apis.io/apis/todoist/todoist-sections-api/) — Section management operations
+- [Todoist Sync API](https://apis.io/apis/todoist/todoist-sync-api/) — Incremental sync operations
+- [Todoist Tasks API](https://apis.io/apis/todoist/todoist-tasks-api/) — Task (item) management operations
+- [Todoist User API](https://apis.io/apis/todoist/todoist-user-api/) — User account and settings operations
+- [Todoist Workspaces API](https://apis.io/apis/todoist/todoist-workspaces-api/) — Workspace management operations
 
-## Timestamps
+### Published properties
 
-- **Created:** 2025-01-08
-- **Modified:** 2026-05-30
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### GraphQL (1)
 
-### Todoist API
+GraphQL schemas.
 
-The Todoist API v1 provides programmatic access to Todoist task management, projects, sections, labels, reminders, comments, workspaces, and more. Supports OAuth 2.0 and personal API tokens for authentication. Includes incremental sync via the /sync endpoint for efficient client-server data synchronization.
+- [Moved to /providers/todoist/](https://apis.io/graphqls/todoist/todoist-graphql/)
 
-- **Human URL:** [https://developer.todoist.com/api/v1/](https://developer.todoist.com/api/v1/)
-- **Base URL:** `https://api.todoist.com/api/v1`
+#### Agentic access (1)
 
-#### Tags
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- Productivity
-- Tasks
-- Projects
-- Task Management
+- [Todoist Agentic Access](https://apis.io/agentic-access/todoist/todoist-agentic-access/)
 
-#### Properties
+#### JSON Schema (2)
 
-- [Documentation](https://developer.todoist.com/api/v1/)
-- [OpenAPI](https://raw.githubusercontent.com/api-evangelist/todoist/refs/heads/main/openapi/todoist-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [AsyncAPI](https://raw.githubusercontent.com/api-evangelist/todoist/refs/heads/main/openapi/todoist-asyncapi.yml) — [AsyncAPI Specification](https://www.asyncapi.com/docs/reference/specification/latest)
-- [JSON Schema](https://raw.githubusercontent.com/api-evangelist/todoist/refs/heads/main/json-schema/todoist-task-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [Spectral Rules](https://raw.githubusercontent.com/api-evangelist/todoist/refs/heads/main/rules/todoist-rules.yml)
-- [Vocabulary](https://raw.githubusercontent.com/api-evangelist/todoist/refs/heads/main/vocabulary/todoist-vocabulary.yml)
-- [Postman Collection](collections/todoist.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/todoist.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+The data models the API reads and writes.
 
-### Todoist REST API v2
+- [Todoist Project](https://apis.io/schemas/todoist/todoist-project/)
+- [Todoist Task](https://apis.io/schemas/todoist/todoist-task/)
 
-The Todoist REST API v2 is the legacy recommended API for external integrations, providing access to tasks, projects, sections, labels, comments, and filters. Uses Bearer token authentication with OAuth 2.0 support.
+#### JSON Structure (1)
 
-- **Human URL:** [https://developer.todoist.com/rest/v2/](https://developer.todoist.com/rest/v2/)
-- **Base URL:** `https://api.todoist.com/rest/v2`
+Data models expressed in JSON Structure.
 
-#### Tags
+- [Todoist Task Structure](https://apis.io/json-structure/todoist/todoist-task-structure/)
 
-- Productivity
-- Tasks
-- REST
+#### JSON-LD (1)
 
-#### Properties
+Linked-data contexts for the provider's vocabulary.
 
-- [Documentation](https://developer.todoist.com/rest/v2/)
-- [Postman Collection](collections/todoist.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/todoist.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Todoist Context](https://apis.io/jsonld/todoist/todoist-context/)
 
-### Todoist Sync API v9
+#### Vocabulary (1)
 
-The Todoist Sync API is designed for clients maintaining a local representation of user data, allowing incremental synchronization of projects, tasks, labels, filters, and reminders. Supports batch commands for efficient updates.
+The provider's domain terms, defined.
 
-- **Human URL:** [https://developer.todoist.com/sync/v9/](https://developer.todoist.com/sync/v9/)
-- **Base URL:** `https://api.todoist.com/sync/v9`
+- [Todoist Vocabulary](https://apis.io/vocabularies/todoist/todoist-vocabulary/)
 
-#### Tags
+#### Examples (3)
 
-- Sync
-- Productivity
-- Tasks
+Example requests and responses.
 
-#### Properties
+- [Todoist Create Project Example](https://apis.io/examples/todoist/todoist-create-project-example/)
+- [Todoist Create Task Example](https://apis.io/examples/todoist/todoist-create-task-example/)
+- [Todoist List Tasks Example](https://apis.io/examples/todoist/todoist-list-tasks-example/)
 
-- [Documentation](https://developer.todoist.com/sync/v9/)
-- [Reference](https://developer.todoist.com/sync/v9/)
-- [Postman Collection](collections/todoist.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/todoist.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Collections (20)
 
-## Common Properties
+Postman and Open Collection request collections.
 
-- [LinkedIn](https://www.linkedin.com/company/doist)
+- [Todoist API](https://apis.io/collections/todoist/open-todoist/)
+- [Todoist Webhooks](https://apis.io/collections/todoist/open-todoist-asyncapi/)
+- [Todoist Comments API](https://apis.io/collections/todoist/open-todoist-comments-api/)
+- [Todoist Comments Labels API](https://apis.io/collections/todoist/open-todoist-labels-api/)
+- [Todoist Comments Projects API](https://apis.io/collections/todoist/open-todoist-projects-api/)
+- [Todoist Comments Reminders API](https://apis.io/collections/todoist/open-todoist-reminders-api/)
+- [Todoist Comments Sections API](https://apis.io/collections/todoist/open-todoist-sections-api/)
+- [Todoist Comments Sync API](https://apis.io/collections/todoist/open-todoist-sync-api/)
+- [Todoist Comments Tasks API](https://apis.io/collections/todoist/open-todoist-tasks-api/)
+- [Todoist Comments User API](https://apis.io/collections/todoist/open-todoist-user-api/)
+- [Todoist Comments Workspaces API](https://apis.io/collections/todoist/open-todoist-workspaces-api/)
+- [Todoist Comments API](https://apis.io/collections/todoist/postman-todoist-comments-api/)
+- [Todoist Comments Labels API](https://apis.io/collections/todoist/postman-todoist-labels-api/)
+- [Todoist Comments Projects API](https://apis.io/collections/todoist/postman-todoist-projects-api/)
+- [Todoist Comments Reminders API](https://apis.io/collections/todoist/postman-todoist-reminders-api/)
+- [Todoist Comments Sections API](https://apis.io/collections/todoist/postman-todoist-sections-api/)
+- [Todoist Comments Sync API](https://apis.io/collections/todoist/postman-todoist-sync-api/)
+- [Todoist Comments Tasks API](https://apis.io/collections/todoist/postman-todoist-tasks-api/)
+- [Todoist Comments User API](https://apis.io/collections/todoist/postman-todoist-user-api/)
+- [Todoist Comments Workspaces API](https://apis.io/collections/todoist/postman-todoist-workspaces-api/)
+
+#### Governance rules (2)
+
+Spectral rulesets for the provider's contracts.
+
+- [Todoist — jsonschema rules](https://apis.io/rules/todoist/todoist-jsonschema-spectral-rules/)
+- [Todoist API Rules](https://apis.io/rules/todoist/todoist-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Todoist Authentication](https://apis.io/security/todoist/todoist-authentication/)
+- [Todoist Domain Security](https://apis.io/security/todoist/todoist-domain-security/)
+- [Todoist Trust Center](https://apis.io/security/todoist/todoist-trust-center/)
+- [Todoist Vulnerability Disclosure](https://apis.io/security/todoist/todoist-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Todoist Plans Pricing](https://apis.io/plans/todoist/todoist-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Todoist Rate Limits](https://apis.io/rate-limits/todoist/todoist-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Todoist Finops](https://apis.io/finops/todoist/todoist-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
 - [Website](https://todoist.com/)
-- [Developer  Portal](https://developer.todoist.com/)
 - [Documentation](https://developer.todoist.com/api/v1/)
-- [Sign Up](https://todoist.com/users/showregister)
-- [Login](https://todoist.com/auth/login)
-- [Authentication](https://developer.todoist.com/guides/#oauth)
-- [Webhooks](https://developer.todoist.com/api/v1/#webhooks)
-- [S D Ks](https://developer.todoist.com/guides/#sdks)
-- [Python  S D K](https://github.com/Doist/todoist-api-python)
-- [Type Script  S D K](https://github.com/Doist/todoist-sdk-typescript)
-- [M C P  Server](https://github.com/doist/todoist-ai)
-- [GitHub Organization](https://github.com/Doist)
-- [Blog](https://doist.com/blog/)
 - [Pricing](https://todoist.com/pricing)
-- [Terms of Service](https://doist.com/terms-of-service)
-- [Privacy Policy](https://doist.com/privacy-policy)
-- [Integrations](https://www.todoist.com/integrations)
+- [Blog](https://doist.com/blog/)
+- [Terms of service](https://doist.com/terms-of-service)
+- [Privacy policy](https://doist.com/privacy-policy)
+- [GitHub](https://github.com/Doist)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 49.3** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 62.1 |
+| Contract governance | 27.3 |
+| Operational transparency | 28.9 |
+| Developer ergonomics | 48.8 |
+| Access clarity | 43.4 |
+
+**Agent readiness 22.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | unknown |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 31.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/todoist/](https://apis.io/providers/todoist/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Todoist: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/todoist/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
