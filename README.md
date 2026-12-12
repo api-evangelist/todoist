@@ -72,7 +72,7 @@ Todoist is a productivity platform providing task management APIs for developers
 
 Everything profiled for Todoist is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/todoist/](https://apis.io/providers/todoist/)** — or go straight to one of the APIs or properties below.
 
-### APIs (11)
+### APIs (23)
 
 - [Todoist REST API v2](https://apis.io/apis/todoist/todoist-rest-api/) — The Todoist REST API v2 is the legacy recommended API for external integrations, providing access to tasks, projects, sections, labels, comments, and…
 - [Todoist Sync API v9](https://apis.io/apis/todoist/todoist-sync-api-v9/) — The Todoist Sync API is designed for clients maintaining a local representation of user data, allowing incremental synchronization of projects, tasks,…
@@ -85,16 +85,28 @@ Everything profiled for Todoist is published on APIs.io rather than in this repo
 - [Todoist Tasks API](https://apis.io/apis/todoist/todoist-tasks-api/) — Task (item) management operations
 - [Todoist User API](https://apis.io/apis/todoist/todoist-user-api/) — User account and settings operations
 - [Todoist Workspaces API](https://apis.io/apis/todoist/todoist-workspaces-api/) — Workspace management operations
+- [Todoist Activity API](https://apis.io/apis/todoist/todoist-activity-api/) — _Availability of the activity log and the duration of event storage are dependent on the current user plan. These values are indicated by the `activity_log`…
+- [Todoist Authorization API](https://apis.io/apis/todoist/todoist-authorization-api/) — <blockquote class="lang-specific shell"> <p>An authenticated request with authorization header:</p> </blockquote> ```shell $ curl…
+- [Todoist Backups API](https://apis.io/apis/todoist/todoist-backups-api/) — _Availability of backups functionality is dependent on the current user plan. This value is indicated by the automatic_backups property of the user plan…
+- [Todoist Billing API](https://apis.io/apis/todoist/todoist-billing-api/) — The Billing API from Todoist, for billing.
+- [Todoist Emails API](https://apis.io/apis/todoist/todoist-emails-api/) — The Emails API from Todoist, for emails.
+- [Todoist Filters API](https://apis.io/apis/todoist/todoist-filters-api/) — Filters are created and updated via the `/sync` endpoint. They can also be deleted with the endpoint below.
+- [Todoist Folders API](https://apis.io/apis/todoist/todoist-folders-api/) — The Folders API from Todoist, for folders.
+- [Todoist IDs API](https://apis.io/apis/todoist/todoist-ids-api/) — Endpoints related to ID mappings between v1 and v2
+- [Todoist Location reminders API](https://apis.io/apis/todoist/todoist-location-reminders-api/) — _Availability of location reminders is dependent on the current user plan._
+- [Todoist Templates API](https://apis.io/apis/todoist/todoist-templates-api/) — Templates allow exporting of a project's tasks to a file or URL, and then importing of the task list to a new or existing project. Availability of project…
+- [Todoist Uploads API](https://apis.io/apis/todoist/todoist-uploads-api/) — Availability of uploads functionality and the maximum size for a file attachment are dependent on the current user plan. These values are indicated by the…
+- [Todoist Workspace API](https://apis.io/apis/todoist/todoist-workspace-api/) — The Workspace API from Todoist, for workspace.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
+#### AsyncAPI (1)
 
-GraphQL schemas.
+Event-driven and webhook contracts.
 
-- [Moved to /providers/todoist/](https://apis.io/graphqls/todoist/todoist-graphql/)
+- [Todoist Webhooks](https://apis.io/asyncapis/todoist/todoist-webhooks/)
 
 #### Agentic access (1)
 
@@ -160,6 +172,20 @@ Postman and Open Collection request collections.
 - [Todoist Comments User API](https://apis.io/collections/todoist/postman-todoist-user-api/)
 - [Todoist Comments Workspaces API](https://apis.io/collections/todoist/postman-todoist-workspaces-api/)
 
+#### Overlays (9)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Todoist Comments Api Phrasing Overlay](https://apis.io/overlays/todoist/todoist-comments-api-phrasing-overlay/)
+- [Todoist Labels Api Phrasing Overlay](https://apis.io/overlays/todoist/todoist-labels-api-phrasing-overlay/)
+- [Todoist Projects Api Phrasing Overlay](https://apis.io/overlays/todoist/todoist-projects-api-phrasing-overlay/)
+- [Todoist Reminders Api Phrasing Overlay](https://apis.io/overlays/todoist/todoist-reminders-api-phrasing-overlay/)
+- [Todoist Sections Api Phrasing Overlay](https://apis.io/overlays/todoist/todoist-sections-api-phrasing-overlay/)
+- [Todoist Sync Api Phrasing Overlay](https://apis.io/overlays/todoist/todoist-sync-api-phrasing-overlay/)
+- [Todoist Tasks Api Phrasing Overlay](https://apis.io/overlays/todoist/todoist-tasks-api-phrasing-overlay/)
+- [Todoist User Api Phrasing Overlay](https://apis.io/overlays/todoist/todoist-user-api-phrasing-overlay/)
+- [Todoist Workspaces Api Phrasing Overlay](https://apis.io/overlays/todoist/todoist-workspaces-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -176,11 +202,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Todoist Trust Center](https://apis.io/security/todoist/todoist-trust-center/)
 - [Todoist Vulnerability Disclosure](https://apis.io/security/todoist/todoist-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Todoist Plans Pricing](https://apis.io/plans/todoist/todoist-plans-pricing/)
+- [Todoist Price Estimates](https://apis.io/plans/todoist/todoist-price-estimates/)
 
 #### Rate limits (1)
 
@@ -200,26 +227,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://todoist.com/)
 - [Documentation](https://developer.todoist.com/api/v1/)
+- [Getting started](https://www.todoist.com/help/automations/get-started)
 - [Pricing](https://todoist.com/pricing)
+- [Support](https://www.todoist.com/help)
 - [Blog](https://doist.com/blog/)
+- [Security](https://www.todoist.com/security)
+- [Compliance](https://www.todoist.com/security)
 - [Terms of service](https://doist.com/terms-of-service)
 - [Privacy policy](https://doist.com/privacy-policy)
 - [GitHub](https://github.com/Doist)
 
 ## API Evangelist rating
 
-**Kin Score 49.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 54.3** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 62.1 |
+| Contract quality | 63.9 |
 | Contract governance | 27.3 |
-| Operational transparency | 28.9 |
+| Operational transparency | 28.6 |
 | Developer ergonomics | 48.8 |
-| Access clarity | 43.4 |
+| Access clarity | 66.0 |
 
-**Agent readiness 22.6** — agent-aware
+**Agent readiness 31.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -227,23 +258,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | — |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
+| Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 31.4** — Horizontal (data, software, accessibility, platform)
 
