@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Todoist is a productivity platform providing task management APIs for developers. The Todoist API v1 unifies the Sync and REST APIs into a single interface, offering programmatic access to tasks, projects, sections, labels, reminders, comments, workspaces, and webhooks. SDKs are available in Python and TypeScript.
+Todoist is a productivity platform that offers a suite of task management APIs enabling developers to integrate robust to‑do list functionality into their applications. The service provides REST and Sync APIs for creating, updating, and retrieving tasks, projects, sections, labels, reminders, comments, and workspaces, along with webhook support for real‑time event handling. SDKs are available for Python and TypeScript, and the platform emphasizes simplicity, cross‑platform availability, and AI‑enhanced automation features. The company’s mission is to empower individuals and teams worldwide to organize work and life efficiently, as described on its About Us page.
 
 **Areas:** Productivity · Task · To-Do · Task Management · Collaboration
 
@@ -114,12 +114,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Todoist Agentic Access](https://apis.io/agentic-access/todoist/todoist-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (39)
 
 The data models the API reads and writes.
 
-- [Todoist Project](https://apis.io/schemas/todoist/todoist-project/)
-- [Todoist Task](https://apis.io/schemas/todoist/todoist-task/)
+- [_BackupResponse](https://apis.io/schemas/todoist/todoist-backup-response/)
+- [Body](https://apis.io/schemas/todoist/todoist-body-0dc72dfd/)
+- [Body](https://apis.io/schemas/todoist/todoist-body-2013c505/)
+- [Body](https://apis.io/schemas/todoist/todoist-body-4c96330f/)
+- [Body](https://apis.io/schemas/todoist/todoist-body-7afc8315/)
+- [Body](https://apis.io/schemas/todoist/todoist-body-8e7e8a3c/)
+- [Body](https://apis.io/schemas/todoist/todoist-body-999fd79a/)
+- [Body](https://apis.io/schemas/todoist/todoist-body-9c2f879b/)
+- [Body](https://apis.io/schemas/todoist/todoist-body-b48755ce/)
+- [Body](https://apis.io/schemas/todoist/todoist-body-b628cfc1/)
+- [Body](https://apis.io/schemas/todoist/todoist-body-e1a528d7/)
+- [Body](https://apis.io/schemas/todoist/todoist-body-e4b32da9/)
+- [Body_upload_file_api_v1_uploads_post](https://apis.io/schemas/todoist/todoist-body-upload-file-api-v1-uploads-post/)
+- [CreateFromTemplateIdResponse](https://apis.io/schemas/todoist/todoist-create-from-template-id-response/)
+- [CreateUserTemplateResponse](https://apis.io/schemas/todoist/todoist-create-user-template-response/)
+- [_CreditStateResponse](https://apis.io/schemas/todoist/todoist-credit-state-response/)
+- [_EmailResponse](https://apis.io/schemas/todoist/todoist-email-response/)
+- [FolderOrderKeyRestView](https://apis.io/schemas/todoist/todoist-folder-order-key-rest-view/)
+- [_HistoryResponse](https://apis.io/schemas/todoist/todoist-history-response/)
+- [IDMappingsMultipleResponse](https://apis.io/schemas/todoist/todoist-idmappings-multiple-response/)
+- [_MigratePersonalTokenResponse](https://apis.io/schemas/todoist/todoist-migrate-personal-token-response/)
+- [NotificationLocationSyncView](https://apis.io/schemas/todoist/todoist-notification-location-sync-view/)
+- [PaginatedList](https://apis.io/schemas/todoist/todoist-paginated-list-activity-events/)
+- [PaginatedList](https://apis.io/schemas/todoist/todoist-paginated-list-folder-order-key-rest-view/)
+- [PaginatedList](https://apis.io/schemas/todoist/todoist-paginated-list-notification-location-sync-view/)
+- …and 14 more published on APIs.io
 
 #### JSON Structure (1)
 
